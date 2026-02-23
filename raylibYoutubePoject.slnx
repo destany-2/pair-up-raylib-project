@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="raylibYoutubePoject/raylibYoutubePoject.vcxproj" Id="18c0e6de-f77b-44de-b6c3-c32012114cad" />
+</Solution>
